@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment (do NOT track)
+hw4env/
+
+# macOS system files
+.DS_Store
+
+# Model weights (large files)
+*.pth
+
+# Results folder (all generated images)
+results/
+
+# Nested Git repo (ignore everything inside)
+hw4-ICSI535/
+
+# Logs & temporary files
+*.log
